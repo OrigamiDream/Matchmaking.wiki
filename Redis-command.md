@@ -33,8 +33,8 @@ To publish/receive your command, you have to register the command.
 ```java
 matchmakingManager.registerRedis("commandKey", NewHandler.class);
 ```
-**CAUTION!!** 
-`commandKey` is a unique value.
+**CAUTION!!** <br/>
+`commandKey` is a unique value. <br/>
 Therefore cannot be duplicated other else in same channel
 
 You have to publish the command to send it to other channel.
