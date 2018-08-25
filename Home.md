@@ -17,7 +17,11 @@ This project uses Maven as a build management.
 
 To compile the sources to **Plugins** and **Executable jars,** follow next Maven command.
 ```maven
-mvn clean install
+./mvnw clean install
+```
+Windows:
+```maven
+./mvnw.cmd clean install
 ```
 
 You can file the result at `/target` folder from each of modules.
