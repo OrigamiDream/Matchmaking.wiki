@@ -17,3 +17,7 @@ mvn clean install
 ```
 
 You can file the result at `/target` folder from each of modules.
+
+### Guideline/How to use
+- [Basic tutorial](https://github.com/OrigamiDream/Matchmaking/wiki/Basic-tutorial)
+- [Redis command](https://github.com/OrigamiDream/Matchmaking/wiki/Redis-command)
