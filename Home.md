@@ -23,3 +23,4 @@ You can file the result at `/target` folder from each of modules.
 - [Redis command](https://github.com/OrigamiDream/Matchmaking/wiki/Redis-command)
 - [Matchmaking processor](https://github.com/OrigamiDream/Matchmaking/wiki/Matchmaking-processor)
 - [New matchmaking](https://github.com/OrigamiDream/Matchmaking/wiki/New-matchmaking)
+- [MatchmakingLoader](https://github.com/OrigamiDream/Matchmaking/wiki/MatchmakingLoader) Plugin
