@@ -1,4 +1,4 @@
-[![](https://jitpack.io/v/OrigamiDream/Matchmaking.svg)](https://jitpack.io/#OrigamiDream/Matchmaking)
+[![Build Status](https://travis-ci.org/OrigamiDream/Matchmaking.svg?branch=master)](https://travis-ci.org/OrigamiDream/Matchmaking) [![](https://jitpack.io/v/OrigamiDream/Matchmaking.svg)](https://jitpack.io/#OrigamiDream/Matchmaking)
 [![](https://img.shields.io/github/license/mashape/apistatus.svg)](https://github.com/OrigamiDream/Matchmaking/blob/master/LICENSE)
 
 
