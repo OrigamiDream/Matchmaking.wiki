@@ -48,7 +48,7 @@ public class YourResponseHandler implements CommandResponse {
 ### Results
 - `SUCCESS`: Your matchmaking was successful.
 - `FAILURE`: Failed to process your matchmaking.
-- `NOT_AVAILABLE`: No available servers to process matchmaking. (Maybe all servers are still using.)
+- `NOT_AVAILABLE`: No available servers to process matchmaking. (Maybe all servers are still be in running.)
 
 ### Send a request
 Now, you are ready.<br/>
