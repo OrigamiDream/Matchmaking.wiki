@@ -22,3 +22,4 @@ You can file the result at `/target` folder from each of modules.
 - [Basic tutorial](https://github.com/OrigamiDream/Matchmaking/wiki/Basic-tutorial)
 - [Redis command](https://github.com/OrigamiDream/Matchmaking/wiki/Redis-command)
 - [Matchmaking processor](https://github.com/OrigamiDream/Matchmaking/wiki/Matchmaking-processor)
+- [New matchmaking](https://github.com/OrigamiDream/Matchmaking/wiki/New-matchmaking)
