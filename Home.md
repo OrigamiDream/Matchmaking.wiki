@@ -11,7 +11,7 @@ Provides launching/suspending specific identified servers using Redis.
 
 This project uses Maven as a build management.
 
-To compile the sources to **Executable jars,** follow next Maven command.
+To compile the sources to **Plugins** and **Executable jars,** follow next Maven command.
 ```maven
 mvn clean install
 ```
