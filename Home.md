@@ -3,6 +3,12 @@ Welcome to **Matchmaking Wiki**!
 This is a simple Matchmaking Framework for Minecraft/JVM-Environment projects.
 Provides launching/suspending specific identified servers using Redis.
 
+### Requires
+- Redis
+- Java 8
+
+### Compile
+
 This project uses Maven as a build management.
 
 To compile the sources to **Executable jars,** follow next Maven command.
