@@ -25,6 +25,7 @@ You can get this sample at [here](https://github.com/OrigamiDream/Matchmaking/bl
 
 `"matchType"` a key to classificate matchmaking-able servers<br/>
 `"directory"` is a location of your server (Bukkit, Spigot, etc.)<br/>
+Obviously, `"directory"` is being wrapped with Java native file API, this also supports **NAS**<br/>
 `"command"` is a command to launch your server in `"directory"`<br/>
 **DO NOT set `"command"` which executes server directly. (like `java -jar Bukkit.jar`)<br/>**
 
