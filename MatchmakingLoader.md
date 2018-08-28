@@ -16,9 +16,7 @@ matchType=Unknown
 serverName=TEST_01
 ```
 
-Set your server address, port, matchType and serverName.<br/>
-**CAUSION!! address and port is not be synchornized with `server.properties` automatically.<br/>
-You have to synchronize the configuration manually.**
+Set your server address, port, matchType and serverName.
 
 Still don't know what is `matchType`?<br/>
 See this: [configuration](https://github.com/OrigamiDream/Matchmaking/wiki/Matchmaking-processor#configuration)
